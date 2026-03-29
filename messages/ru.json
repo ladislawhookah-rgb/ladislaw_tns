@@ -1,0 +1,249 @@
+{
+  "nav": {
+    "portfolio": "Портфолио",
+    "services": "Услуги",
+    "about": "Обо мне",
+    "contact": "Контакты"
+  },
+  "hero": {
+    "badge": "Владислав • Front-End / Full-Stack • 4+ года",
+    "title": ["Превращаю идеи в", "быстрые и красивые", "веб-продукты"],
+    "subtitle": "Продукты с SEO-фокусом, анимацией и конверсией. Чистая архитектура, внимание к деталям, wow-эффект.",
+    "cta_primary": "Смотреть работы",
+    "cta_secondary": "Обсудить проект",
+    "stat_projects": "Проектов",
+    "stat_conversion": "Рост конверсии",
+    "stat_a11y": "Lighthouse",
+    "floating_cwv_title": "Core Web Vitals",
+    "floating_cwv_sub": "LCP 1.0s • CLS 0.01 • INP 98ms",
+    "floating_conv_title": "Конверсия",
+    "floating_conv_sub": "+38% после редизайна"
+  },
+  "about": {
+    "title": "Обо мне",
+    "bio": "Front-End / Full-Stack инженер с 4+ годами опыта. Люблю сложные UI, чистые интерфейсы и производительность. Ориентируюсь на бизнес-результат: скорость, SEO, высокий CR.",
+    "photo_alt": "Фото Владислава",
+    "tagline": "Front-End / Full-Stack · Черкасская область, Украина",
+    "skills_title": "Технологии",
+    "skills": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Tailwind",
+      "Framer Motion",
+      "Node.js",
+      "PostgreSQL",
+      "Vercel",
+      "Figma",
+      "WebGL",
+      "Testing Library",
+      "Playwright"
+    ],
+    "pillars": ["SSR/SSG/ISR", "A11y", "Testing", "CI/CD", "Design Tokens", "Analytics"]
+  },
+  "portfolio": {
+    "title": "Портфолио",
+    "subtitle": "Bento-сетка кейсов с метриками результата.",
+    "cta_discuss": "Обсудить похожий кейс",
+    "cta_details": "Детали",
+    "modal_close": "Закрыть",
+    "modal_context": "Контекст",
+    "modal_role": "Роль",
+    "modal_challenge": "Задача",
+    "modal_solution": "Решение",
+    "modal_results": "Результаты",
+    "modal_live": "Открыть",
+    "cards": [
+      {
+        "title": "E-commerce Pro",
+        "tech": "Next.js • Stripe • ISR",
+        "metric": "+42% CR",
+        "imageSeed": "shop",
+        "context": "Высоконагруженный магазину нужны быстрые карточки товаров, понятный чекаут и сильное SEO без потери гибкости мерчандайзинга.",
+        "role": "Lead front-end — архитектура, перформанс, интеграция Stripe и деплой.",
+        "challenge": "Медленный LCP на PDP, высокий отказ от корзины и дубли SEO между локалями.",
+        "solution": "ISR для каталога, оптимизация изображений, упрощённый чекаут и структурированные данные.",
+        "results": ["+42% CR после редизайна", "LCP с 2.8s до 1.1s на mobile", "+18% органики за 6 недель"],
+        "liveLink": "https://example.com/ecommerce-pro"
+      },
+      {
+        "title": "SaaS Dashboard",
+        "tech": "React • TanStack • WebSockets",
+        "metric": "-63% TTFB",
+        "imageSeed": "dashboard",
+        "context": "Операциям нужны метрики в реальном времени и масштабируемый UI для сложных таблиц.",
+        "role": "Full-stack — UI, TanStack Query, WebSocket и API.",
+        "challenge": "Тяжёлый SSR и каскад запросов давали медленный первый экран.",
+        "solution": "Edge-first загрузка, стриминг скелетонов и оптимистичные обновления.",
+        "results": ["-63% TTFB", "INP <120ms", "Меньше нагрузки на поддержку"],
+        "liveLink": "https://example.com/saas-dashboard"
+      },
+      {
+        "title": "Landing + SEO",
+        "tech": "Next.js • MDX • OG",
+        "metric": "98/100 LH",
+        "imageSeed": "seo",
+        "context": "Маркетингу нужен быстрый лендинг на MDX с сильными превью в соцсетях.",
+        "role": "Front-end — MDX, метаданные, OG и аналитика.",
+        "challenge": "Разрозненные meta и слабые превью, правки через разработку.",
+        "solution": "MDX-слой, автогенерация OG и безопасные metadata API.",
+        "results": ["Lighthouse 98/100", "Рост CTR в соцсетях", "Быстрее публикации"],
+        "liveLink": "https://example.com/landing-seo"
+      },
+      {
+        "title": "Marketplace",
+        "tech": "Node • Postgres • Prisma",
+        "metric": "+28% ARPU",
+        "imageSeed": "market",
+        "context": "Двустороннему маркетплейсу нужны устойчивые листинги, поиск и выплаты.",
+        "role": "Full-stack — Prisma, поиск, вебхуки и онбординг продавцов.",
+        "challenge": "Хрупкое создание объявлений и слабая выдача для новых продавцов.",
+        "solution": "Гайды онбординга, улучшение ранжирования и сверка выплат.",
+        "results": ["+28% ARPU", "Лучше релевантность", "Меньше ошибок"],
+        "liveLink": "https://example.com/marketplace"
+      },
+      {
+        "title": "Mobile PWA",
+        "tech": "Vite • Workbox • i18n",
+        "metric": "1.1s LCP",
+        "imageSeed": "pwa",
+        "context": "Полевым командам нужны офлайн-формы, push и быстрая установка.",
+        "role": "Front-end — PWA, кеширование и i18n.",
+        "challenge": "Слабый интернет и тяжёлый JS снижали надёжность.",
+        "solution": "Workbox-уровни кеша, сплиттинг и тонкая настройка install prompt.",
+        "results": ["1.1s LCP", "Лучше офлайн-сценарии", "Больше установок"],
+        "liveLink": "https://example.com/mobile-pwa"
+      },
+      {
+        "title": "Design System",
+        "tech": "Storybook • Tokens • A11y",
+        "metric": "-40% dev time",
+        "imageSeed": "ds",
+        "context": "Нескольким командам нужна консистентность UI и быстрее поставка фич.",
+        "role": "Инженер дизайн-системы — токены, Storybook CI и a11y.",
+        "challenge": "Дрейф UI, дубли компонентов и долгий QA.",
+        "solution": "Токены, визуальная регрессия и формализованные a11y-проверки.",
+        "results": ["~40% быстрее UI", "Меньше a11y-регрессий", "Проще handoff"],
+        "liveLink": "https://example.com/design-system"
+      }
+    ]
+  },
+  "services": {
+    "title": "Услуги",
+    "subtitle": "Прозрачные пакеты. Фокус на результат и быстрый старт.",
+    "popular": "ПОПУЛЯРНЫЙ",
+    "plans": [
+      {
+        "name": "Start",
+        "price": "$100",
+        "features": ["Лендинг 1 стр.", "SEO базовое", "Анимации", "До 2 ревизий"],
+        "details": "Отлично подходит для быстрого запуска персонального бренда или MVP-лендинга.",
+        "timeline": "5-7 дней",
+        "highlight": false
+      },
+      {
+        "name": "Growth",
+        "price": "$500",
+        "features": ["До 5 страниц", "i18n", "Подключение CMS", "A/B структура"],
+        "details": "Для бизнеса, которому нужен масштабируемый сайт и стабильные заявки.",
+        "timeline": "10-14 дней",
+        "highlight": false
+      },
+      {
+        "name": "Pro",
+        "price": "$1000",
+        "features": ["Кастомные компоненты", "SSR/SSG/ISR", "Аудит производительности", "Поддержка 30 дней"],
+        "details": "Максимальный пакет для высокой конверсии, сильного SEO и сложных задач.",
+        "timeline": "14-21 день",
+        "highlight": true
+      },
+      {
+        "name": "Custom",
+        "price": "По запросу",
+        "features": ["SaaS / E-commerce", "Интеграции", "CI/CD", "SLA"],
+        "details": "Индивидуальная архитектура для сложных продуктов, API и долгой поддержки.",
+        "timeline": "По оценке",
+        "highlight": false
+      }
+    ],
+    "cta": "Выбрать пакет",
+    "modal_title": "Пакет",
+    "modal_about": "Что входит",
+    "modal_timeline": "Срок",
+    "modal_order": "Заказать",
+    "modal_close": "Закрыть"
+  },
+  "seo": {
+    "title": "SEO и производительность — приоритет",
+    "points": [
+      { "k": "Lighthouse", "v": "95–100" },
+      { "k": "LCP", "v": "≤1.2s" },
+      { "k": "CLS", "v": "≤0.01" },
+      { "k": "INP", "v": "≤120ms" }
+    ]
+  },
+  "contact": {
+    "title": "Контакты",
+    "subtitle": "Кратко опишите задачу — отвечу в течение дня.",
+    "name": "Имя",
+    "email": "Email",
+    "message": "Сообщение",
+    "package": "Пакет",
+    "send": "Отправить",
+    "success": "Спасибо! Сообщение отправлено.",
+    "error": "Не удалось отправить. Попробуйте снова.",
+    "sending": "Отправляю...",
+    "privacy": "Отправляя форму, вы соглашаетесь на обработку персональных данных для связи по проекту.",
+    "social": {
+      "telegram": "Телеграм",
+      "instagram": "Инстаграм",
+      "facebook": "Фейсбук",
+      "phone": "Телефон",
+      "email": "Email"
+    },
+    "packages": ["Start", "Growth", "Pro", "Custom"]
+  },
+  "footer": {
+    "rights": "Все права защищены.",
+    "home": "Главная"
+  },
+  "schema": {
+    "person_name": "Vladyslav",
+    "job": "Front-End / Full-Stack Engineer",
+    "description": "Создаю быстрые, доступные и SEO-оптимизированные веб-продукты с wow-эффектом. База: Черкасская область, Украина; удалённая работа с клиентами по Украине и ЕС.",
+    "site_name": "Vladyslav — Front-End / Full-Stack",
+    "breadcrumb_home": "Главная",
+    "place_name": "Черкасская область, Украина",
+    "address_region": "Черкасская область",
+    "service_name": "Веб-разработка и продуктовые интерфейсы",
+    "service_description": "Front-end и full-stack на React и Next.js: скорость, SEO, доступность, анимации и рост конверсии.",
+    "service_types": ["Веб-разработка", "Front-end", "Full-stack", "SEO", "Производительность", "Интернационализация"],
+    "knows_about": ["React", "TypeScript", "Next.js", "Tailwind CSS", "Node.js", "SEO", "Core Web Vitals", "Доступность"],
+    "same_as": [],
+    "faq": [
+      {
+        "question": "Где вы географически находитесь?",
+        "answer": "База в Черкасской области (Украина). Проекты веду удалённо для клиентов по Украине и в ЕС."
+      },
+      {
+        "question": "Какой основной стек?",
+        "answer": "TypeScript, React, Next.js, Tailwind CSS, Node.js; акцент на SEO, Core Web Vitals и доступности."
+      },
+      {
+        "question": "Берёте ли локальные проекты в области?",
+        "answer": "Да — лендинги, корпоративные сайты и продуктовые интерфейсы; связь удобными для вас каналами."
+      },
+      {
+        "question": "Как быстро можно начать?",
+        "answer": "После короткого брифа старт обычно в течение нескольких дней в зависимости от пакета и сложности."
+      }
+    ]
+  },
+  "metadata": {
+    "title": "Vladyslav — Front-End / Full-Stack Engineer",
+    "description": "Front-end / full-stack инженер в Черкасской области, Украина. Быстрые сайты и веб-приложения с сильным SEO, доступностью и производительностью.",
+    "keywords": "Vladyslav, фронтенд, full-stack, Next.js, React, TypeScript, веб-разработка, SEO, Черкасская область, Украина, удалённо",
+    "site_name": "Vladyslav — Engineer",
+    "author_name": "Vladyslav"
+  }
+}
