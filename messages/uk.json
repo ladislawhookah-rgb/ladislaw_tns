@@ -115,9 +115,8 @@
           "+28% ARPU після покращення онбордингу",
           "Краща релевантність пошуку",
           "Менше операційних помилок завдяки автоматизації"
-        ],
-        "liveLink": "https://example.com/marketplace"
-      },
+        ]    
+         },
       {
         "title": "Mobile PWA",
         "tech": "Vite • Workbox • i18n",
